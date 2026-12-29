@@ -1,25 +1,17 @@
-# https://clashparty.org/docs/guide/override/yaml
-
-# 直接覆盖整个规则
-# rules:
-#   - DOMAIN,dev-idn.rydgames.com,DIRECT
-
-# 在原规则前面追加规则
-+rules:
+payload:
   # 公司
-  - DOMAIN-SUFFIX,hisk.app,DIRECT
-  # 印尼主包
-  - DOMAIN,dev-idn.rydgames.com,DIRECT
-  - DOMAIN,idn-dev.rydgames.com,DIRECT
-  - DOMAIN,dev-cdn.rydgames.com,DIRECT
-  - DOMAIN,idn-internal-ack.huoys.com,DIRECT
-  - DOMAIN,idn-internal-nginx.huoys.com,DIRECT
-  # 印尼副包
-  - DOMAIN,dev-nginx-neoparty.huoys.com,DIRECT
-  # 泰国副包
-  - DOMAIN,thai-nginx-dev.siamfortunegold.com,DIRECT
-  - DOMAIN,thai-dev.siamfortunegold.com,DIRECT
+  - DOMAIN-SUFFIX,hisk.app
 
-# 在原规则后面追加规则
-# rules+:
-#   - DOMAIN,baidu.com,DIRECT
+  # 印尼主包
+  - DOMAIN,dev-idn.rydgames.com
+  - DOMAIN,idn-dev.rydgames.com
+  - DOMAIN,dev-cdn.rydgames.com
+  - DOMAIN,idn-internal-ack.huoys.com
+  - DOMAIN,idn-internal-nginx.huoys.com
+
+  # 印尼副包
+  - DOMAIN,dev-nginx-neoparty.huoys.com
+
+  # 泰国副包
+  - DOMAIN,thai-nginx-dev.siamfortunegold.com
+  - DOMAIN,thai-dev.siamfortunegold.com
