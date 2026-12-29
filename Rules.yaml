@@ -1,17 +1,1 @@
-payload:
-  # 公司
-  - DOMAIN-SUFFIX,hisk.app
 
-  # 印尼主包
-  - DOMAIN,dev-idn.rydgames.com
-  - DOMAIN,idn-dev.rydgames.com
-  - DOMAIN,dev-cdn.rydgames.com
-  - DOMAIN,idn-internal-ack.huoys.com
-  - DOMAIN,idn-internal-nginx.huoys.com
-
-  # 印尼副包
-  - DOMAIN,dev-nginx-neoparty.huoys.com
-
-  # 泰国副包
-  - DOMAIN,thai-nginx-dev.siamfortunegold.com
-  - DOMAIN,thai-dev.siamfortunegold.com
